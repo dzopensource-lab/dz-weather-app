@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DZ Weather — Oussama Boudinar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🌤️ DZ Weather</h1>
+      <p class="subtitle">Real-time weather · Built with vanilla JavaScript + Open-Meteo API</p>
+    </header>
+
+    <form id="search-form">
+      <input type="text" id="search-input" placeholder="Search city..." autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="suggestions" class="suggestions"></div>
+
+    <div id="status" class="status">
+      <button id="geo-btn" class="geo-btn">📍 Use my location</button>
+    </div>
+
+    <div id="weather" class="weather hidden"></div>
+
+    <div id="error" class="error hidden"></div>
+  </div>
+
+  <footer>
+    <p>© 2026 Oussama Boudinar · <a href="https://github.com/dzopensource-lab">GitHub</a> · Powered by <a href="https://open-meteo.com">Open-Meteo</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
